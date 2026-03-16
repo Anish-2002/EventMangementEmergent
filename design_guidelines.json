@@ -1,0 +1,132 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "Nectar",
+      "theme_mode": "dark",
+      "archetype": "Eco-Modern",
+      "tone": "Sustainable, Vibrant, Community-Focused, Tech-Forward"
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Outfit, sans-serif",
+        "body": "Manrope, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "display": "text-6xl md:text-8xl font-bold tracking-tighter leading-none",
+        "h1": "text-4xl md:text-6xl font-bold tracking-tight",
+        "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+        "h3": "text-2xl font-medium tracking-normal",
+        "body_lg": "text-lg leading-relaxed",
+        "body": "text-base leading-relaxed text-muted-foreground",
+        "caption": "text-sm text-muted-foreground uppercase tracking-widest"
+      },
+      "imports": [
+        "https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Outfit:wght@400;500;700;900&display=swap"
+      ]
+    },
+    "colors": {
+      "palette": {
+        "background": "#0A0A0A",
+        "foreground": "#FAFAFA",
+        "card": "#121212",
+        "card_foreground": "#FFFFFF",
+        "popover": "#0F0F10",
+        "popover_foreground": "#FAFAFA",
+        "primary": "#10B981",
+        "primary_foreground": "#000000",
+        "secondary": "#F59E0B",
+        "secondary_foreground": "#000000",
+        "muted": "#27272A",
+        "muted_foreground": "#A1A1AA",
+        "accent": "#1F2937",
+        "accent_foreground": "#10B981",
+        "destructive": "#7F1D1D",
+        "destructive_foreground": "#FEF2F2",
+        "border": "#27272A",
+        "input": "#27272A",
+        "ring": "#10B981"
+      },
+      "usage": {
+        "gradients": "No full-screen gradients. Use subtle radial gradients (e.g., 'bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-emerald-900/20 via-background to-background') for depth.",
+        "glassmorphism": "bg-black/40 backdrop-blur-xl border border-white/10 shadow-2xl",
+        "surface": "bg-[#121212] border border-white/5",
+        "active_state": "text-emerald-400 bg-emerald-400/10 border-emerald-400/20"
+      }
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-12 lg:p-24",
+      "section_gap": "gap-12 md:gap-24",
+      "component_gap": "gap-4 md:gap-8",
+      "border_radius": {
+        "sm": "rounded-sm",
+        "md": "rounded-md",
+        "lg": "rounded-lg",
+        "xl": "rounded-xl",
+        "2xl": "rounded-2xl",
+        "pill": "rounded-full"
+      }
+    },
+    "layout_strategies": {
+      "marketing_hero": {
+        "type": "Asymmetric",
+        "description": "Split screen or heavy typo-visual overlay. Use large typographic headers mixed with floating 3D/parallax elements.",
+        "classes": "grid grid-cols-1 lg:grid-cols-12 gap-12 items-center min-h-[80vh]"
+      },
+      "bento_grid": {
+        "type": "Event Discovery",
+        "description": "Variable span grid for events. Hero event spans 2 cols, standard events span 1.",
+        "classes": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6 auto-rows-[400px]"
+      },
+      "dashboard_grid": {
+        "type": "High Density",
+        "description": "Strict grid for data. No gaps between cards visually, but use borders to separate.",
+        "classes": "grid grid-cols-1 md:grid-cols-4 gap-4"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_20px_rgba(16,185,129,0.3)] transition-all duration-300 font-medium px-8 py-3 rounded-full",
+        "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/90 transition-all duration-300 font-medium px-8 py-3 rounded-full",
+        "outline": "border border-input bg-transparent hover:bg-accent hover:text-accent-foreground transition-all duration-300 px-8 py-3 rounded-full",
+        "ghost": "hover:bg-accent hover:text-accent-foreground transition-all duration-300 px-4 py-2 rounded-md"
+      },
+      "cards": {
+        "event_card": "group relative overflow-hidden rounded-2xl bg-card border border-white/5 hover:border-primary/50 transition-all duration-500",
+        "dashboard_widget": "bg-[#0F0F10] border border-white/5 rounded-xl p-6 flex flex-col justify-between hover:bg-[#151516] transition-colors"
+      },
+      "inputs": {
+        "default": "flex h-12 w-full rounded-md border border-input bg-transparent px-3 py-1 text-sm shadow-sm transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50"
+      }
+    },
+    "visual_assets": {
+      "icons": "lucide-react",
+      "images": {
+        "hero_concert": "https://images.unsplash.com/photo-1709731191876-899e32264420?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwzfHxjb25jZXJ0JTIwY3Jvd2QlMjBuaWdodCUyMGxpZ2h0c3xlbnwwfHx8fDE3NzM3MDI0MzB8MA&ixlib=rb-4.1.0&q=85",
+        "event_yoga": "https://images.unsplash.com/photo-1626771653769-c7d3dd810e33?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODh8MHwxfHNlYXJjaHwzfHxvdXRkb29yJTIweW9nYSUyMGV2ZW50JTIwc3Vuc2V0fGVufDB8fHx8MTc3MzcwMjQzMXww&ixlib=rb-4.1.0&q=85",
+        "event_tech": "https://images.unsplash.com/photo-1698899114689-1d150e8cfa7e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwzfHx0ZWNoJTIwd29ya3Nob3AlMjBjb2RpbmclMjBkYXJrJTIwcm9vbXxlbnwwfHx8fDE3NzM3MDI0MzJ8MA&ixlib=rb-4.1.0&q=85",
+        "event_art": "https://images.unsplash.com/photo-1769117619995-78fc971f041b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBhcnQlMjBnYWxsZXJ5JTIwZXZlbnR8ZW58MHx8fHwxNzczNzAyNDMyfDA&ixlib=rb-4.1.0&q=85"
+      },
+      "3d_libraries": {
+        "recommended": "framer-motion",
+        "usage": "Use Framer Motion for layout transitions (layoutId) and micro-interactions. Avoid heavy 3D unless necessary for the Hero."
+      }
+    },
+    "accessibility": {
+      "contrast_check": "Ensure all text on dark backgrounds is at least #A1A1AA (Grey 400) or lighter.",
+      "focus_states": "focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+      "reduced_motion": "Respect 'prefers-reduced-motion' by disabling heavy animations."
+    },
+    "universal_guidelines": [
+      "Do not use gradients for text.",
+      "Use 'data-testid' for all interactive elements.",
+      "Never use pure black (#000000) for card backgrounds, use #121212 or #0A0A0A.",
+      "Buttons must have a hover state that is distinct from the normal state.",
+      "Input fields must have a visible focus state.",
+      "Use 'sonner' for toasts.",
+      "Components must use named exports.",
+      "Pages must use default exports.",
+      "Tailwind 'class' mode is enabled for dark mode."
+    ]
+  }
+}
