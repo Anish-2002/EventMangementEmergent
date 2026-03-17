@@ -198,7 +198,8 @@ export default function OrganizerAuthPage() {
                             </Button>
                         </form>
 
-                        <p className="text-center text-muted-foreground mt-6">
+                        <div className="text-center mt-6 space-y-2">
+                        <p className="text-muted-foreground">
                             {mode === 'register' ? (
                                 <>
                                     Already have an organizer account?{' '}
@@ -221,6 +222,12 @@ export default function OrganizerAuthPage() {
                                 </>
                             )}
                         </p>
+                        <p className="text-sm text-muted-foreground">
+                            <a href="/forgot-password" className="text-amber-400/70 hover:text-amber-400 hover:underline">
+                                Forgot your password?
+                            </a>
+                        </p>
+                    </div>
 
                         <p className="text-center text-muted-foreground mt-4 text-sm">
                             Looking to attend events instead?{' '}

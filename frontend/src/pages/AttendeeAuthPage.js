@@ -151,7 +151,8 @@ export default function AttendeeAuthPage() {
                             </Button>
                         </form>
 
-                        <p className="text-center text-muted-foreground mt-6">
+                        <div className="text-center mt-6 space-y-2">
+                        <p className="text-muted-foreground">
                             {mode === 'register' ? (
                                 <>
                                     Already have an account?{' '}
@@ -174,6 +175,12 @@ export default function AttendeeAuthPage() {
                                 </>
                             )}
                         </p>
+                        <p className="text-sm text-muted-foreground">
+                            <a href="/forgot-password" className="text-emerald-400/70 hover:text-emerald-400 hover:underline">
+                                Forgot your password?
+                            </a>
+                        </p>
+                    </div>
                     </div>
                 </div>
 
