@@ -1,3 +1,8 @@
+.App {
+    min-height: 100vh;
+    background-color: #0A0A0A;
+}
+
 .App-logo {
     height: 40vmin;
     pointer-events: none;
@@ -10,7 +15,7 @@
 }
 
 .App-header {
-    background-color: #0f0f10;
+    background-color: #0A0A0A;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -21,7 +26,7 @@
 }
 
 .App-link {
-    color: #61dafb;
+    color: #10B981;
 }
 
 @keyframes App-logo-spin {
@@ -31,4 +36,24 @@
     to {
         transform: rotate(360deg);
     }
+}
+
+/* QR Scanner styles */
+#qr-reader {
+    width: 100%;
+    max-width: 100%;
+}
+
+#qr-reader video {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+}
+
+#qr-reader__scan_region {
+    min-height: 300px;
+}
+
+#qr-reader__dashboard {
+    display: none !important;
 }
